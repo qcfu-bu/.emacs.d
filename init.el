@@ -600,7 +600,7 @@ Avoids an error on systems without aspell/hunspell/ispell."
   (setq magit-bury-buffer-function 'magit-restore-window-configuration
         ;; Open in the selected window; diffs (e.g. while committing) and the
         ;; process buffer go to another window.
-        magit-display-buffer-function #'magit-display-buffer-same-window-except-diff-v1))
+        magit-display-buffer-function #'magit-display-buffer-traditional))
 
 (use-package diff-hl
   :straight t
