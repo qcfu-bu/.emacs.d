@@ -109,11 +109,14 @@
           (fringe bg-main)
           (bg-line-number-inactive bg-main))))
 
-(use-package auto-dark
-  :straight t
-  :config
-  (setq auto-dark-themes '((modus-vivendi) (modus-operandi))) ; (dark-theme light-theme)
-  (auto-dark-mode 1))
+
+(use-package doom-themes
+  :straight t)
+
+(use-package spacemacs-theme
+  :straight t)
+
+(load-theme 'spacemacs-dark t)
 
 ;;;; modeline
 (use-package doom-modeline
