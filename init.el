@@ -116,7 +116,7 @@
 (use-package spacemacs-theme
   :straight t)
 
-(load-theme 'spacemacs-dark t)
+(load-theme 'doom-one t)
 
 ;;;; modeline
 (use-package doom-modeline
