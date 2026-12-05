@@ -89,26 +89,7 @@
 
 ;;;; theme
 (use-package modus-themes
-  :straight t
-  :init
-  ;; Scale headings (Org, Markdown, ...).  modus maps e.g.
-  ;; `markdown-ts-heading-N' to `modus-themes-heading-N', which have no
-  ;; height unless set here.  Set before auto-dark loads the theme.
-  (setq modus-themes-headings
-        '((0 . (1.4))
-          (1 . (1.3))
-          (2 . (1.2))
-          (3 . (1.1))
-          (t . (1.05))))
-  ;; Dark grey instead of black: the main background takes the fringe's
-  ;; #1e1e1e; fringe and line numbers follow it, and `bg-dim' (code blocks,
-  ;; etc.) moves a step lighter so it still stands out.
-  (setq modus-vivendi-palette-overrides
-        '((bg-main "#1e1e1e")
-          (bg-dim "#2a2a2a")
-          (fringe bg-main)
-          (bg-line-number-inactive bg-main))))
-
+  :straight t)
 
 (use-package doom-themes
   :straight t)
@@ -116,7 +97,7 @@
 (use-package spacemacs-theme
   :straight t)
 
-(load-theme 'doom-one t)
+(load-theme 'modus-vivendi t)
 
 ;;;; modeline
 (use-package doom-modeline
